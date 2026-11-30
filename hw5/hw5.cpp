@@ -38,13 +38,16 @@ void merge_sort(int left, int right) {
         }
 
     }
+    // Put in the rest of the elements in left array
     while (i <= mid) {
         temp[k++] = arr[i++];
     }
+    // Put in the rest of the elements in right array
     while (j <= right) {
         temp[k++] = arr[j++];
     }
-    
+
+    // Copy back from temp to arr
     for (int idx = left; idx <= right; idx++) {
         arr[idx] = temp[idx];
     }
