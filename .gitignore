@@ -17,3 +17,6 @@ aah.cpp
 # cheat sheets
 *.pdf
 cheat_sheets/*.html
+
+# Course code examples
+examples/
